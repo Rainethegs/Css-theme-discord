@@ -1,3 +1,5 @@
+**I'm a Lunatic-Howan-SBR!!.css IS THE MAIN FILE!!**
+
 https://imgur.com/a/im-lunatic-howan-show-by-rock-plqEyrE
 https://betterdiscord.app/themes/Lande%20della%20Discordia
 https://github.com/ungiglio/DiscordDiscordia/blob/2bb4257878fb905d1345e5e86d5b6e86df4eab8f/discordia.theme.css
