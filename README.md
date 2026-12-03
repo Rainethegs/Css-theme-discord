@@ -1,4 +1,6 @@
 **I'm a Lunatic-Howan-SBR!!.css IS THE MAIN FILE!!**
+FOR YOUR OWN THEM IN "I'm a Lunatic-Howan-SBR!!.css" CHANGE LINE 26; Example:     --custom-image-url: url('CHANGEME');
+ANOTHER EXAMPLE     --custom-image-url: url('YourURLHere.githubisacoolwebsite');
 
 https://imgur.com/a/im-lunatic-howan-show-by-rock-plqEyrE
 https://betterdiscord.app/themes/Lande%20della%20Discordia
